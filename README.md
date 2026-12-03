@@ -1,10 +1,10 @@
 # immut-agent
 
-**This skill is discontinued.**
+**The agent skills in this repository are discontinued.**
 
 The product this repository installed was shut down on 10 August 2026. Its infrastructure was torn down on 21 August 2026. `backend.immut.io` no longer resolves. `npx skills add enroh-ops/immut-agent` will not talk to a live API.
 
-Do not follow old install steps on this page, in `SETUP.md`, or in `skills/immut-proof/SKILL.md`. They describe a service that is gone.
+Do not follow old install steps on this page or in `SETUP.md`. They describe a service that is gone.
 
 ## What immut is now
 

@@ -12,7 +12,7 @@ Zero-dependency command line tool (Node 20+) for **hash-only** immut proofs: fin
 
 > **What is published.** Alongside the file commitment, the record carries commitments to your organisation and the uploading user (name, email, domain). Under the salted default these are keyed hashes; do not assume the record is anonymous.
 
-This CLI is for integrators and custom workflows. The **public AI agent skill** stores files on immut instead (see the [repo README](../README.md) and [`skills/immut-proof/SKILL.md`](../skills/immut-proof/SKILL.md)).
+This CLI is for integrators and custom workflows. See the [repo README](../README.md).
 
 ## Install
 
@@ -63,7 +63,7 @@ For salted proofs (org default), keep `proofNonce` from the create response or s
 
 ## Docs
 
-- Human + agent skill guide: [../README.md](../README.md)  
+- Repo README: [../README.md](../README.md)  
 - Website: https://www.immut.io/docs  
 - Machine bootstrap: `GET https://backend.immut.io/api/v1/docs`  
 

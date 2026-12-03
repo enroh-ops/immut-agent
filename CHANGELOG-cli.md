@@ -1,7 +1,6 @@
 # Changelog — `immut-cli`
 
-Changes to `cli/`. The **agent skill has its own changelog** (`CHANGELOG-skill.md`) and its own version
-— this repo has no single repo-wide version, and a CLI release is never coupled to a skill release.
+Changes to `cli/`. This repo has no single repo-wide version.
 
 **Release:** bump `cli/package.json` `version` → add an entry here → tag `cli-vX.Y.Z` → `npm publish`
 from `cli/`. See `webapp/agents/ARCHITECTURE.md` § Independent release model and `webapp/agents/CLI.md`.
@@ -20,7 +19,7 @@ Closes both blockers recorded below. No behaviour change to any command.
   `verify`, and the **salted HMAC verification math** (match, mismatch, nonce-from-sidecar, missing nonce).
   *Gotcha for future maintainers:* the runner must spawn the CLI **asynchronously** — a synchronous spawn
   blocks the event loop, the in-process stub can never answer, and the child hangs forever.
-- **CI added** (`.github/workflows/cli.yml`) — path-scoped to `cli/**` so a skill change never runs or
+- **CI added** (`.github/workflows/cli.yml`) — path-scoped to `cli/**` so a change outside `cli/` never runs or
   fails this pipeline. Runs the tests on Node 20 and 22 and asserts the zero-dependency property still
   holds.
 - **BREAKING (pre-publish): `engines.node` raised `>=18` → `>=20`.** 18 is EOL and `node:test` is only
