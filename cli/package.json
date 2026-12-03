@@ -1,7 +1,7 @@
 {
   "name": "immut-cli",
   "version": "0.1.0",
-  "description": "Command line tool for immut, the proof layer for digital files. Hash a file locally and anchor a proof of when it existed. Some plans and org settings anchor to a test network, where records are impermanent demonstrations, so trust the network named in each result. With this CLI the file's CONTENTS never leave your machine (the digest, file name, size and any --description are sent); immut's web app and agent skill upload the file instead.",
+  "description": "Command line tool for immut, the proof layer for digital files. Hash a file locally and anchor a proof of when it existed. Some plans and org settings anchor to a test network, where records are impermanent demonstrations, so trust the network named in each result. With this CLI the file's CONTENTS never leave your machine (the digest, file name, size and any --description are sent).",
   "keywords": ["immut", "proof of existence", "file integrity", "timestamping", "compliance evidence", "audit evidence", "cli", "hash-only", "sha256"],
   "homepage": "https://www.immut.io/ai-agents",
   "bugs": { "email": "djh@immut.io" },
